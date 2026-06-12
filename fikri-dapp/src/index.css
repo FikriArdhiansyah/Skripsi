@@ -1,0 +1,16 @@
+/* RESET GLOBAL UNTUK MENGHAPUS BAWAAN VITE / CREATE REACT APP */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0a0b0d; /* Menjamin latar belakang hitam penuh */
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  display: block; /* Memaksa block layout, bukan flex center bawaan template */
+}
